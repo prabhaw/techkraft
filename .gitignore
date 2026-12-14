@@ -4,3 +4,4 @@ node_modules/
 backend/dist/
 backend/src/generated/
 backend/.husky/_
+.DS_Store
